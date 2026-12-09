@@ -4,29 +4,32 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FutureFoodWorld – The Brief on the future of food</title>
-  <meta name="description" content="FutureFoodWorld is a weekly newsletter on the future of food: functional food and drinks, new products and ingredients, food technology, policy and capital.">
+  <meta name="description" content="FutureFoodWorld is an independent weekly newsletter on the future of food: functional food and drinks, new products and ingredients, food technology, policy and capital.">
   <meta name="robots" content="noindex">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23cb0b82'/%3E%3Ctext x='14' y='48' font-family='Arial' font-size='46' font-weight='bold' fill='%23f5cb01'%3EF%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="css/fonts/Anton-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/ffw.css">
 </head>
 <body>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="logo" href="./">Future<span>Food</span>World</a>
+  <header class="mast">
+    <div class="wrap">
+      <div class="mast-line"><span class="l">Independent</span><span class="r">Global<a href="./" class="on">EN</a><a href="de/">DE</a></span></div>
+      <div class="mast-main">
+        <a class="logo" href="./"><img src="img/ffw-logo.png" width="2167" height="289" alt="FutureFoodWorld"></a>
       <nav aria-label="Main">
         <a href="#brief">The Brief</a>
-        <a href="#beats">Coverage</a>
-        <a href="#subscribe" class="btn btn-small">Subscribe</a>
+        <a href="#beats">Beats</a>
+        <a href="#subscribe" class="btn">Subscribe</a>
       </nav>
+      </div>
     </div>
   </header>
-
   <main>
     <section class="hero">
       <div class="wrap">
         <p class="kicker">The weekly brief on the future of food</p>
         <h1>What changes on the shelf, in the factory and in the rules&nbsp;– explained in five minutes.</h1>
-        <p class="lead">FutureFoodWorld follows new ingredients, production methods, regulation and investment in food, and explains what they mean in practice: for products, costs, nutrition and market access.</p>
+        <p class="lead">FutureFoodWorld follows new ingredients, production methods, regulation and investment in food and explains what they mean in practice: for products, costs, nutrition and market access.</p>
         <div class="hero-cta">
           <a href="#subscribe" class="btn">Get The Brief</a>
           <span class="langs">In German, English, Korean and Arabic</span>
@@ -38,39 +41,46 @@
       <div class="wrap two-col">
         <div>
           <h2>The Brief</h2>
-          <p>Every edition opens with <strong>In Focus</strong>: one development, researched in depth. It is followed by <strong>short &amp; relevant</strong>, the week's most important news in five beats, each with a link to the original source. <strong>On the Radar</strong> closes with something worth watching.</p>
+          <p>Each edition opens with one development, researched in depth. It is followed by the week's most important news in five beats, each with a link to the original source. A closing item looks at what is coming next.</p>
+          <h2 style="margin-top:36px">Who it is for</h2>
+          <p>Food industry, retail, research, investors and policy makers – and consumers who want to know what ends up on their plate. Journalistic, sourced and readable without a specialist degree. Measurable facts are kept apart from marketing claims.</p>
         </div>
-        <ul class="facts">
-          <li><span>For</span> food industry, retail, research, investors, policy makers and curious consumers</li>
-          <li><span>Approach</span> journalistic, sourced, readable without a specialist degree</li>
-          <li><span>Focus</span> economic and practical consequences, not hype</li>
+        <ul class="parts">
+          <li><b>In Focus</b><span>One topic, researched in depth</span></li>
+          <li><b>Short &amp; relevant</b><span>The week's news, sorted into five beats</span></li>
+          <li><b>On the Radar</b><span>What is worth watching next</span></li>
         </ul>
       </div>
     </section>
 
-    <section id="beats" class="section alt">
+    <section id="beats" class="section soft">
       <div class="wrap">
         <h2>Five beats</h2>
         <div class="beats">
           <article>
+            <span class="tag">Functional</span>
             <h3>Functional Food &amp; Drinks</h3>
-            <p>Consumer products around nutrition, health, fitness and longevity&nbsp;– measurable properties kept apart from marketing claims.</p>
+            <p>Consumer products around nutrition, health, fitness and longevity.</p>
           </article>
           <article>
+            <span class="tag">Products</span>
             <h3>Products &amp; Retail</h3>
-            <p>New foods and ingredients with a concrete function: alternative proteins, novel fats, sugar reduction, taste and texture.</p>
+            <p>New foods and ingredients with a concrete function: proteins, fats, sugar reduction, taste and texture.</p>
           </article>
           <article>
+            <span class="tag">Technology</span>
             <h3>Technology</h3>
-            <p>Fermentation, cell cultivation, biotechnology, process innovation and AI applications that change how food is made.</p>
+            <p>Fermentation, cell cultivation, biotechnology and AI applications that change how food is made.</p>
           </article>
           <article>
+            <span class="tag">Policy</span>
             <h3>Policy</h3>
-            <p>Approvals, food law, labelling, funding and the regulatory differences between markets.</p>
+            <p>Approvals, food law, labelling, funding and regulatory differences between markets.</p>
           </article>
           <article>
+            <span class="tag">Capital</span>
             <h3>Capital</h3>
-            <p>Funding rounds, acquisitions, plant investments&nbsp;– and the setbacks, closures and insolvencies, too.</p>
+            <p>Funding rounds, acquisitions and plant investments – and the setbacks and insolvencies, too.</p>
           </article>
         </div>
       </div>
@@ -79,17 +89,16 @@
     <section id="subscribe" class="section subscribe">
       <div class="wrap narrow">
         <h2>Subscribe to The Brief</h2>
-        <p>Free, weekly, unsubscribe any time.</p>
-        <!-- PLATZHALTER: Hier kommt das Maileon-Anmeldeformular (Double-Opt-in) hinein. -->
-        <div class="placeholder">Sign-up form coming soon.</div>
+        <p>Free, weekly, unsubscribe at any time.</p>
+        <!-- PLATZHALTER: Maileon-Anmeldeformular (Double-Opt-in) -->
+        <div class="placeholder">The sign-up form will appear here.</div>
       </div>
     </section>
   </main>
-
   <footer class="foot">
     <div class="wrap foot-inner">
       <p>© löffel.media · FutureFoodWorld</p>
-      <p><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p>
+      <p><a href="impressum.html">Imprint</a> · <a href="datenschutz.html">Privacy</a></p>
     </div>
   </footer>
 </body>

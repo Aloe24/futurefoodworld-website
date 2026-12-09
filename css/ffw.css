@@ -1,0 +1,149 @@
+/* FutureFoodWorld – Styleguide nach dem Newsletter "The Brief"
+   Schriften: Anton (Überschriften), Roboto (Text)
+   Farben: Text #222222, Magenta #cb0b82, Gelb #f5cb01, Linien #dddddd, Grau #666666 */
+
+@font-face {
+  font-family: 'Anton';
+  src: url('fonts/Anton-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('fonts/Roboto-VariableFont_wdth,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-stretch: 75% 100%;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --ink: #222222;
+  --grey: #666666;
+  --line: #dddddd;
+  --magenta: #cb0b82;
+  --yellow: #f5cb01;
+  --soft: #f6f6f6;
+  --head: Anton, Impact, "Arial Narrow", Arial, sans-serif;
+  --body: Roboto, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 17px;
+  line-height: 1.6;
+  letter-spacing: 0.65px;
+}
+
+h1, h2, h3 {
+  font-family: var(--head);
+  font-weight: 400;
+  color: var(--ink);
+  letter-spacing: 0.65px;
+  margin: 0;
+}
+
+a { color: var(--magenta); font-weight: 700; text-decoration: underline; }
+a:hover { color: var(--ink); }
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 32px; }
+.narrow { max-width: 680px; }
+
+/* Kopf wie im Newsletter: Kennzeile, Logo, gelbe Linie */
+.mast { border-bottom: 2px solid var(--yellow); }
+.mast-line {
+  display: flex; justify-content: space-between;
+  padding: 14px 0 12px; border-bottom: 1px solid var(--line);
+  font-size: 11px; line-height: 1.4; letter-spacing: 1px; text-transform: uppercase;
+}
+.mast-line .l { font-weight: 700; color: var(--ink); }
+.mast-line .r { color: var(--grey); }
+.mast-line .r a { color: var(--grey); font-weight: 400; text-decoration: none; margin-left: 14px; }
+.mast-line .r a:hover, .mast-line .r a.on { color: var(--magenta); }
+.mast-main { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 22px 0; }
+.logo img { display: block; width: 420px; max-width: 100%; height: auto; }
+.mast-main nav { display: flex; gap: 22px; align-items: center; font-size: 15px; }
+.mast-main nav a { color: var(--ink); font-weight: 500; text-decoration: none; }
+.mast-main nav a:hover { color: var(--magenta); }
+
+.btn {
+  display: inline-block; background: var(--magenta); color: #fff !important;
+  font-family: var(--body); font-weight: 700; text-decoration: none;
+  letter-spacing: 0.65px; padding: 13px 24px; border-radius: 3px;
+}
+.btn:hover { background: var(--ink); }
+.mast-main nav a.btn { padding: 9px 18px; font-size: 14px; }
+
+/* Einstieg */
+/* Diagonales Linienmuster wie hg_muster_01.svg, nach links ausgeblendet */
+.hero {
+  padding: 72px 0 64px;
+  background:
+    linear-gradient(90deg, #fff 35%, rgba(255,255,255,0.4) 100%),
+    repeating-linear-gradient(135deg, #fff 0 21px, #eeeeee 21px 28px);
+}
+.kicker {
+  font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  color: var(--magenta); margin: 0 0 14px;
+}
+.hero h1 { font-size: clamp(36px, 5.4vw, 60px); line-height: 1.12; max-width: 880px; margin-bottom: 22px; }
+.lead { font-size: 19px; max-width: 700px; margin: 0 0 32px; }
+.hero-cta { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.langs { font-size: 13px; color: var(--grey); }
+
+/* Abschnitte */
+.section { padding: 64px 0; border-top: 2px solid var(--yellow); }
+.section.soft { background: var(--soft); }
+.section h2 { font-size: 34px; line-height: 1.2; margin-bottom: 18px; }
+
+.two-col { display: grid; grid-template-columns: 3fr 2fr; gap: 56px; align-items: start; }
+.parts { list-style: none; margin: 0; padding: 0; }
+.parts li { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.parts li:first-child { border-top: 1px solid var(--line); }
+.parts b { display: block; font-family: var(--head); font-weight: 400; font-size: 22px; line-height: 1.3; }
+.parts span { font-size: 15px; color: var(--grey); }
+
+.beats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0; border-top: 1px solid var(--line); }
+.beats article { padding: 22px 20px 26px 0; border-bottom: 1px solid var(--line); }
+.beats .tag {
+  display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  color: var(--ink); background: var(--yellow); padding: 2px 8px; margin-bottom: 12px;
+}
+.beats h3 { font-size: 22px; line-height: 1.25; margin-bottom: 8px; }
+.beats p { font-size: 15px; margin: 0; }
+
+.subscribe { text-align: center; }
+.subscribe p { margin: 0 0 8px; }
+.placeholder {
+  margin: 24px auto 0; max-width: 520px; padding: 26px;
+  border: 2px dashed var(--line); font-size: 15px; color: var(--grey);
+}
+
+/* Rechtsseiten */
+.legal { padding: 56px 0 88px; }
+.legal h1 { font-size: 40px; margin-bottom: 20px; }
+.legal h2 { font-size: 22px; margin: 32px 0 6px; }
+.todo { background: #fff3b0; padding: 1px 6px; }
+
+/* Fuß */
+.foot { border-top: 2px solid var(--yellow); font-size: 13px; color: var(--grey); }
+.foot-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-top: 22px; padding-bottom: 22px; }
+.foot p { margin: 0; }
+.foot a { color: var(--grey); font-weight: 400; }
+
+@media (max-width: 760px) {
+  .wrap { padding: 0 18px; }
+  .two-col { grid-template-columns: 1fr; gap: 28px; }
+  .mast-main { flex-wrap: wrap; }
+  .logo img { width: 280px; }
+  .mast-main nav a:not(.btn) { display: none; }
+  .hero { padding: 48px 0 44px; }
+  .section { padding: 48px 0; }
+}
