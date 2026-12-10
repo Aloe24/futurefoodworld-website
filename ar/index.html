@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FutureFoodWorld – The Brief: مستقبل الغذاء كل أسبوع</title>
+  <meta name="description" content="اشترك في The Brief، النشرة الأسبوعية المجانية من FutureFoodWorld حول المكونات الجديدة وتقنيات الغذاء والتنظيم والاستثمار.">
+  <meta name="robots" content="noindex">
+  <link rel="alternate" hreflang="en" href="https://www.futurefoodworld.com/">
+  <link rel="alternate" hreflang="de" href="https://www.futurefoodworld.com/de/">
+  <link rel="alternate" hreflang="ko" href="https://www.futurefoodworld.com/kr/">
+  <link rel="alternate" hreflang="ar" href="https://www.futurefoodworld.com/ar/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23cb0b82'/%3E%3Ctext x='14' y='48' font-family='Arial' font-size='46' font-weight='bold' fill='%23f5cb01'%3EF%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../css/landing.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="../ar/"><img class="logo" src="../img/FFW-Logo-Anton-Zweifarbiges-Blatt.png" width="2167" height="289" alt="FutureFoodWorld"></a>
+      <nav class="lang" aria-label="اللغة">
+          <a href="../" hreflang="en" lang="en">EN</a>
+          <a href="../de/" hreflang="de" lang="de">DE</a>
+          <a href="../kr/" hreflang="ko" lang="ko">KR</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="announcement">
+      <div class="container">
+        <p class="eyebrow">نشرة أسبوعية مجانية</p>
+        <h1>ما سيكون على<br>مائدة الغد.<br><span>كل أسبوع.</span></h1>
+        <div class="intro">
+          <p><strong>FutureFoodWorld</strong> نشرة إخبارية دولية مستقلة عن مستقبل الغذاء: مكونات جديدة وتقنيات غذائية وتنظيم واستثمار، نبحث فيها ونوثّق مصادرها ونشرحها في خمس دقائق.</p>
+          <p>اشترك في <strong>The Brief</strong> لتصلك إلى بريدك الإلكتروني كل أسبوع.</p>
+        </div>
+
+        <!-- Anmeldeformular: wird mit dem Maileon-Formular (Double-Opt-in) verbunden -->
+        <form class="signup" id="signup" novalidate>
+          <div class="row">
+            <label class="sr" for="email">بريدك الإلكتروني</label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="بريدك الإلكتروني">
+            <button type="submit">اشترك</button>
+          </div>
+          <label class="consent"><input type="checkbox" name="consent" required> <span>أرغب في تلقي The Brief عبر البريد الإلكتروني، ويمكنني إلغاء الاشتراك في أي وقت. التفاصيل في <a href="../datenschutz.html">سياسة الخصوصية</a>.</span></label>
+          <p class="note">بعد التسجيل ستصلك رسالة بريد إلكتروني لتأكيد اشتراكك.</p>
+          <p class="msg" role="status" hidden>سيُفتح التسجيل قريبًا. شكرًا لاهتمامك!</p>
+        </form>
+      </div>
+      <div class="brand-band" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>FutureFoodWorld · The Brief</span>
+      <span><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">سياسة الخصوصية</a></span>
+      <p class="copyright">© löffel.media</p>
+    </div>
+  </footer>
+
+  <script>
+    // Vorläufig: bis das Maileon-Formular angebunden ist, nur Hinweis anzeigen.
+    document.getElementById('signup').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var f = e.target;
+      if (!f.reportValidity()) return;
+      f.querySelector('.msg').hidden = false;
+    });
+  </script>
+</body>
+</html>

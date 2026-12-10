@@ -1,0 +1,83 @@
+/* FutureFoodWorld Landingpage – Stil der bisherigen Live-Seite, Farben und Schriften wie im Newsletter */
+@font-face { font-family: headline; src: url('fonts/Anton-Regular.ttf') format('truetype'); font-weight: 400 700; font-style: normal; font-display: swap; }
+@font-face { font-family: Roboto; src: url('fonts/Roboto-VariableFont_wdth,wght.ttf') format('truetype'); font-weight: 100 900; font-style: normal; font-display: swap; }
+
+:root { color-scheme: light; --ink: #222; --pink: #cb0b82; --yellow: #f5cb01; --line: #dddddd; }
+* { box-sizing: border-box; }
+html { font-size: 18px; }
+body {
+  margin: 0; min-height: 100svh; display: flex; flex-direction: column;
+  background: repeating-linear-gradient(135deg, #fff 0 30px, #fae9f4 30px 40px, #fff 40px 54px);
+  color: var(--ink); font-family: Roboto, Arial, sans-serif; font-weight: 300; line-height: 1.6;
+}
+.container { width: min(1200px, 100%); padding-inline: clamp(24px, 6vw, 64px); margin-inline: auto; }
+
+.header { border-top: 6px solid var(--pink); padding-block: 28px; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.logo { display: block; mix-blend-mode: multiply; width: clamp(220px, 30vw, 370px); height: auto; }
+.lang { display: flex; gap: 6px; }
+.lang a {
+  display: inline-block; min-width: 44px; padding: 6px 10px; text-align: center;
+  font-family: Roboto, Arial, sans-serif; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em;
+  color: var(--ink); text-decoration: none; background: #fff; border: 2px solid var(--ink);
+}
+.lang a:hover, .lang a:focus-visible { background: var(--yellow); outline: none; }
+
+main { position: relative; flex: 1 1 0%; overflow: hidden; }
+.announcement { position: relative; padding-block: clamp(48px, 7vw, 96px) clamp(72px, 10vw, 128px); }
+.eyebrow {
+  display: inline-block; margin: 0 0 28px; padding: 6px 16px; background: var(--yellow);
+  font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+}
+h1 {
+  font-family: headline, Impact, sans-serif; font-weight: 400;
+  font-size: clamp(2.6rem, 7vw, 5.4rem); line-height: 1.1; margin: 0 0 32px; letter-spacing: -0.015em;
+}
+h1 span { color: var(--pink); }
+.intro { max-width: 600px; font-size: clamp(1rem, 1.6vw, 1.15rem); }
+.intro p { margin: 0 0 12px; }
+strong { font-weight: 700; }
+
+.signup { max-width: 600px; margin-top: 32px; padding: 24px; background: #fff; border-top: 4px solid var(--pink); box-shadow: 0 2px 0 var(--line); }
+.signup .row { display: flex; gap: 10px; }
+.signup input[type=email] {
+  flex: 1 1 auto; min-width: 0; padding: 14px 16px; font: inherit; font-weight: 400; color: var(--ink);
+  border: 2px solid var(--ink); border-radius: 0; background: #fff;
+}
+.signup input[type=email]:focus { outline: 3px solid var(--yellow); outline-offset: 0; }
+.signup button {
+  flex: 0 0 auto; padding: 14px 26px; font: inherit; font-weight: 700; letter-spacing: 0.04em;
+  color: #fff; background: var(--pink); border: 0; cursor: pointer;
+}
+.signup button:hover { background: var(--ink); }
+.consent { display: flex; gap: 10px; align-items: flex-start; margin-top: 16px; font-size: 0.8rem; line-height: 1.5; }
+.consent input { margin-top: 3px; accent-color: var(--pink); }
+.consent a, footer a { color: inherit; text-underline-offset: 3px; }
+.note { margin: 10px 0 0; font-size: 0.75rem; color: #666; }
+.msg { margin: 12px 0 0; padding: 10px 14px; background: var(--yellow); font-weight: 700; font-size: 0.85rem; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.brand-band {
+  position: absolute; right: 0; bottom: 0; width: clamp(100px, 23vw, 360px); height: 16px;
+  background: var(--pink); border-left: clamp(40px, 8vw, 100px) solid var(--yellow);
+}
+
+footer { background: var(--ink); color: #fff; padding-block: 24px; font-size: 0.8rem; }
+footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; }
+footer a:hover { color: var(--yellow); }
+.copyright { flex-basis: 100%; margin: 4px 0 0; opacity: 0.8; }
+
+/* Koreanisch und Arabisch: passende Schriften, Lesrichtung */
+html[lang="ko"] body { word-break: keep-all; font-family: Roboto, "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+html[lang="ko"] h1 { font-family: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-weight: 900; letter-spacing: -0.02em; line-height: 1.2; }
+html[lang="ar"] body, html[lang="ar"] h1 { font-family: "Noto Kufi Arabic", "Geeza Pro", Tahoma, Arial, sans-serif; }
+html[lang="ar"] h1 { font-weight: 700; letter-spacing: normal; line-height: 1.35; }
+html[dir="rtl"] .brand-band { right: auto; left: 0; border-left: 0; border-right: clamp(40px, 8vw, 100px) solid var(--yellow); }
+
+@media (max-width: 560px) {
+  .header { padding-block: 20px; }
+  .header-inner { flex-direction: column; align-items: flex-start; }
+  .signup { padding: 18px; }
+  .signup .row { flex-direction: column; }
+  footer .container { flex-direction: column; gap: 4px; }
+}
