@@ -55,6 +55,9 @@ strong { font-weight: 700; }
 .consent a, footer a { color: inherit; text-underline-offset: 3px; }
 .note { margin: 10px 0 0; font-size: 0.75rem; color: #666; }
 .msg { margin: 12px 0 0; padding: 10px 14px; background: var(--yellow); font-weight: 700; font-size: 0.85rem; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.msg.error { background: #fde2ef; }
+.signup.sending button { opacity: .6; cursor: wait; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 .brand-band {

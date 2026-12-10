@@ -35,8 +35,8 @@
           <p>Subscribe to <strong>The Brief</strong> and get it in your inbox every week.</p>
         </div>
 
-        <!-- Anmeldeformular: wird mit dem Maileon-Formular (Double-Opt-in) verbunden -->
-        <form class="signup" id="signup" novalidate>
+        <!-- Anmeldeformular: sendet an den Anmeldedienst (js/signup.js), der per Maileon-API die Bestätigungsmail auslöst -->
+        <form class="signup" id="signup" novalidate data-lang="en" data-ok="Almost done! Please confirm your subscription via the link in the email we have just sent you." data-err="Something went wrong. Please check your email address and try again." data-pending="Sign-up opens shortly. Thank you for your interest!">
           <div class="row">
             <label class="sr" for="email">Your email address</label>
             <input id="email" name="email" type="email" autocomplete="email" required placeholder="Your email address">
@@ -44,7 +44,8 @@
           </div>
           <label class="consent"><input type="checkbox" name="consent" required> <span>I would like to receive The Brief by email. I can unsubscribe at any time. Details in the <a href="datenschutz.html">privacy policy</a>.</span></label>
           <p class="note">After signing up you will receive an email to confirm your subscription.</p>
-          <p class="msg" role="status" hidden>Sign-up opens shortly. Thank you for your interest!</p>
+          <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="msg" role="status" hidden></p>
         </form>
       </div>
       <div class="brand-band" aria-hidden="true"></div>
@@ -59,14 +60,6 @@
     </div>
   </footer>
 
-  <script>
-    // Vorläufig: bis das Maileon-Formular angebunden ist, nur Hinweis anzeigen.
-    document.getElementById('signup').addEventListener('submit', function (e) {
-      e.preventDefault();
-      var f = e.target;
-      if (!f.reportValidity()) return;
-      f.querySelector('.msg').hidden = false;
-    });
-  </script>
+  <script src="js/signup.js"></script>
 </body>
 </html>
