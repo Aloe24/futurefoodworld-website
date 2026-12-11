@@ -58,6 +58,8 @@ strong { font-weight: 700; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .msg.error { background: #fde2ef; }
 .signup.sending button { opacity: .6; cursor: wait; }
+.btn { display: inline-block; margin-top: 28px; padding: 14px 26px; font-weight: 700; letter-spacing: 0.04em; color: #fff; background: var(--pink); text-decoration: none; }
+.btn:hover, .btn:focus-visible { background: var(--ink); outline: none; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 .brand-band {
