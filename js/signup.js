@@ -2,8 +2,8 @@
 // Schickt E-Mail, Sprache und Einwilligung an den Anmeldedienst (Cloudflare Worker),
 // der den Kontakt per Maileon-API mit Double-Opt-in anlegt.
 //
-// Nach dem Einrichten des Workers hier dessen Adresse eintragen:
-var SIGNUP_ENDPOINT = "";
+// Adresse des Anmeldedienstes (Cloudflare Worker "ffw-signup"):
+var SIGNUP_ENDPOINT = "https://ffw-signup.a-loeffel.workers.dev";
 
 (function () {
   var form = document.getElementById("signup");
