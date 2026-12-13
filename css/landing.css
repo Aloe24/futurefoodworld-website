@@ -16,8 +16,6 @@ body {
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .logo { display: block; mix-blend-mode: multiply; width: clamp(220px, 30vw, 370px); height: auto; }
 .lang { display: flex; align-items: center; gap: 6px; }
-.lang .globe { display: flex; margin-inline-end: 4px; }
-.lang .globe svg { display: block; width: 40px; height: 40px; }
 .lang a {
   display: inline-block; min-width: 44px; height: 40px; padding: 6px 10px; line-height: 24px; text-align: center;
   font-family: Roboto, Arial, sans-serif; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em;

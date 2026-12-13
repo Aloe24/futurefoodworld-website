@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="40" height="40" fill="none" stroke-width="2" stroke-linecap="round">
+  <!-- FutureFoodWorld Globus-Icon: transparenter Hintergrund, Linien in FFW-Gelb, FFW-Magenta und Schwarz.
+       Bisher eingesetzt links neben der Sprachauswahl, 40 x 40 px (so hoch wie die Sprachfelder). -->
+  <path d="M1.5 16h29M3.1 9.5h25.8M3.1 22.5h25.8" stroke="#f5cb01"/>
+  <path d="M16 1.5v29" stroke="#cb0b82"/>
+  <ellipse cx="16" cy="16" rx="6.5" ry="14.5" stroke="#cb0b82"/>
+  <circle cx="16" cy="16" r="14.5" stroke="#222"/>
+</svg>
