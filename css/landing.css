@@ -15,7 +15,9 @@ body {
 .header { border-top: 6px solid var(--pink); padding-block: 28px; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .logo { display: block; mix-blend-mode: multiply; width: clamp(220px, 30vw, 370px); height: auto; }
-.lang { display: flex; gap: 6px; }
+.lang { display: flex; align-items: center; gap: 6px; }
+.lang .globe { display: inline-flex; margin-inline-end: 6px; }
+.lang .globe svg { display: block; width: 34px; height: 34px; }
 .lang a {
   display: inline-block; min-width: 44px; padding: 6px 10px; text-align: center;
   font-family: Roboto, Arial, sans-serif; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em;
