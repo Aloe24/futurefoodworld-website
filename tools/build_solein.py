@@ -10,7 +10,7 @@ ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0
 DE = dict(
     heads={1: 'Weltraumtechnik als Verkaufsargument', 2: 'Ballaststoffe als Vorteil gegenüber Whey', 4: 'Die zweite Fabrik als nächster Schritt'},
     lang="de", dir="de/solein-inside", robots=True, home="../../de/", nav_label="Sprache",
-    nav=[("../../solein-inside/", "en", "EN"), ("../../kr/solein-inside/", "ko", "KR")],
+    nav=[("../../solein-inside/", "en", "EN"), ("../../kr/solein-inside/", "ko", "KR"), ("../../ar/solein-inside/", "ar", "AR")],
     title="Solein Inside – FutureFoodWorld",
     desc="Wie Solar Foods mit Rückenwind aus der EU und Ingredient Branding sein CO₂-Protein Solein aufwertet. Interview mit CFO Ilkka Saura.",
     eyebrow="Im Fokus", h1="Solein Inside",
@@ -36,7 +36,7 @@ DE = dict(
 EN = dict(
     heads={1: 'Space technology as a selling point', 2: 'Fibre as an edge over whey', 4: 'A second factory as the next step'},
     lang="en", dir="solein-inside", robots=False, home="../", nav_label="Language",
-    nav=[("../kr/solein-inside/", "ko", "KR")],
+    nav=[("../kr/solein-inside/", "ko", "KR"), ("../ar/solein-inside/", "ar", "AR")],
     title="Solein Inside – FutureFoodWorld",
     desc="How Solar Foods is using EU momentum and ingredient branding to build value for its CO₂ protein Solein. Interview with CFO Ilkka Saura.",
     eyebrow="In focus", h1="Solein Inside",
@@ -62,7 +62,7 @@ EN = dict(
 KR = dict(
     heads={1: '판매 포인트가 된 우주 기술', 2: '유청과 차별화되는 식이섬유', 4: '다음 단계는 두 번째 공장'},
     lang="ko", dir="kr/solein-inside", robots=False, home="../../kr/", nav_label="언어",
-    nav=[("../../solein-inside/", "en", "EN")],
+    nav=[("../../solein-inside/", "en", "EN"), ("../../ar/solein-inside/", "ar", "AR")],
     title="Solein Inside – 퓨처푸드월드",
     desc="Solar Foods가 EU 시장 진출과 인그리디언트 브랜딩으로 CO₂ 단백질 Solein의 가치를 높이는 방법. 일카 사우라 CFO 인터뷰.",
     eyebrow="집중 조명", h1="Solein Inside",
@@ -85,12 +85,38 @@ KR = dict(
     foot_brand="퓨처푸드월드 · 더 브리프", foot_links=[("../../impressum.html", "Impressum"), ("../../datenschutz.html", "개인정보 처리방침")],
 )
 
+AR = dict(
+    heads={1: 'تقنية الفضاء ميزةٌ تسويقية', 2: 'الألياف الغذائية تفوّقٌ على الواي', 4: 'المصنع الثاني هو الخطوة التالية'},
+    lang="ar", textdir="rtl", dir="ar/solein-inside", robots=False, home="../../ar/", nav_label="اللغة",
+    nav=[("../../solein-inside/", "en", "EN"), ("../../kr/solein-inside/", "ko", "KR")],
+    title="Solein Inside – فيوتشر فود وورلد",
+    desc="كيف تعزّز Solar Foods قيمة بروتين ثاني أكسيد الكربون Solein بفضل الزخم الأوروبي واستراتيجية العلامة المكوِّنة. حوار مع المدير المالي إلكا ساورا.",
+    eyebrow="في دائرة الضوء", h1="Solein Inside",
+    lead="حصلت شركة Solar Foods مؤخرًا على تقييم إيجابي للسلامة من الهيئة الأوروبية لسلامة الأغذية (EFSA) لـ«بروتين ثاني أكسيد الكربون» الذي تنتجه. وتعمل الشركة الفنلندية الآن على ترسيخ منتجها Solein على عبوات عملائها من الشركات الصناعية عبر استراتيجية العلامة المكوِّنة (Ingredient Branding).",
+    byline="بقلم أرنه لوفل",
+    hero_alt="مسحوق بروتين Solein", hero_cap="باستخدام تقنية مستمدة من أبحاث الفضاء في ناسا، تنتج البكتيريا البروتين من ثاني أكسيد الكربون. الصورة: Solar Foods",
+    portrait_alt="إلكا ساورا", portrait_cap="إلكا ساورا، المدير المالي لشركة Solar Foods. الصورة: Solar Foods",
+    first="Dolby Atmos وGore-Tex وNutraSweet، وأخيرًا وليس آخرًا Intel: نجح بعض مورّدي التقنيات والمكوّنات والمواد في ترسيخ منتجاتهم في أذهان الناس إلى حدّ أن استخدامها أصبح في حد ذاته علامةً على الجودة. وهذا الهدف غير المتواضع هو ما تسعى إليه أيضًا الشركة الفنلندية Solar Foods بمكوّنها الغني بالبروتين Solein، الذي صنّفت الهيئة الأوروبية لسلامة الأغذية (EFSA) تناوله على أنه آمن.",
+    cont="تتوقع Solar Foods الحصول على الترخيص النهائي لطرح Solein في السوق في صيف 2027. ولا يزال ذلك بانتظار تصويت اللجنة المختصة التي تضم الدول الأعضاء، ثم الموافقة النهائية من المفوضية الأوروبية. ويتوفر Solein بالفعل في سنغافورة والولايات المتحدة.",
+    paras=[
+        "بعد حصولها على التقييم الإيجابي من EFSA، تستعد Solar Foods الآن لدخول سوق الاتحاد الأوروبي، ويرى مديرها المالي إلكا ساورا (Ilkka Saura) أسبابًا كثيرة تجعل Solein مرشحًا ليصبح «Intel Inside» صناعة الأغذية. ويقول ساورا لمجلة «Lebensmittel Praxis» الألمانية المتخصصة: «أجرينا لهذا الغرض دراسات موسّعة مع عملاء محتملين في أوروبا. وتُظهر البيانات أن المستهلكين مستعدون للتحول إلى منتجات قائمة على Solein إذا ذُكر Solein صراحةً بوصفه أحد المكوّنات». ووفقًا له، أعلنت مجموعة الأغذية الفنلندية العريقة Fazer، وهي أكبر المساهمين، بالفعل عزمها طرح منتجات تحتوي على Solein في الأسواق.",
+        "يرى ساورا أن لإمكانات Solein بوصفه «مكوّنًا ذا علامة تجارية» أسبابًا عديدة، في مقدمتها طريقة الإنتاج الخاصة التي أكسبت المنتج ألقابًا مثل «بروتين الفضاء» و«بروتين ثاني أكسيد الكربون» و«بروتين الهواء»: إذ تستخدم سلالة البكتيريا Xanthobacter sp. SoF1 التي تعتمد عليها Solar Foods الهيدروجين مصدرًا للطاقة وثاني أكسيد الكربون مصدرًا للكربون، وتُضاف إليها عناصر غذائية ومعادن أخرى. ثم تُعالَج الكتلة الحيوية الناتجة وتُجفَّف لتصبح مسحوقًا غنيًا بالبروتين. وقد دُرس مبدأ مشابه في أبحاث الفضاء لدى وكالة ناسا في ستينيات القرن الماضي وسبعينياته، إذ كان الهدف استخدام ثاني أكسيد الكربون الذي يزفره الإنسان لإنتاج الغذاء بمساعدة البكتيريا، وهو الأساس الذي قامت عليه Solar Foods.",
+        "إلى جانب التقنية، يذكر ساورا القيمة الغذائية حجةً محورية، إضافةً إلى التوقعات المتعلقة بالمذاق والقوام. ويُعدّ بروتين مصل اللبن (الواي) أهم معيار للمقارنة لديه. وهنا أيضًا يبدو المدير المالي واثقًا، إذ يقول: «نرى أن Solein يتفوق على الواي». ويضيف أن تركيبة الأحماض الأمينية ونسبة البروتين متقاربتان، غير أن Solein يحتوي أيضًا على ألياف غذائية: «فهي تشكّل عشرة في المئة من المادة الجافة، في حين لا يحتوي الواي على أي ألياف على الإطلاق. و40 في المئة من الألياف في Solein هي بيتا غلوكان. وهذه حجة مهمة جدًا من حيث الفائدة»، بحسب ساورا. ومن التأثيرات الصحية المعروفة لبيتا غلوكان المستخلص من الشوفان والشعير مثلًا تنظيم مستوى الكوليسترول. ووفقًا لساورا، يتمتع Solein أيضًا «بتركيبة أحماض دهنية صحية جدًا، تشبه تلك الموجودة في زيت الزيتون والأفوكادو، إضافةً إلى المعادن والفيتامينات».",
+        "ويرى ساورا أن لاستخدام Solein مزايا مقارنةً بالواي للمصنّعين أنفسهم أيضًا، مشيرًا إلى الارتفاع الحاد في أسعار بروتين مصل اللبن خلال العامين الماضيين. ويعزو ذلك أساسًا إلى طلب متنامٍ هيكليًا بفعل الاتجاه نحو الصحة والبروتين، يقابله عرض محدود. ولذلك تقدّم Solar Foods حاليًا Solein بسعر أقل قليلًا من بروتين مصل اللبن، وتسعى في الوقت نفسه إلى ضمان جودة ثابتة. أما مذاق الواي فيختلف بحسب مصدره: فبروتين مصل اللبن الناتج عن إنتاج جبن الشيدر يختلف مثلًا عن ذلك الناتج عن إنتاج الموتزاريلا.",
+        "الخطوة المهمة التالية لـSolar Foods هي توسيع الطاقة الإنتاجية. وكان الرئيس التنفيذي للشركة رامي يوكيلا (Rami Jokela) قد ذكر في مناسبة أخرى أن الشركة تلقّت استفسارات من أكثر من 40 دولة بشأن مواقع إنتاج محتملة. غير أن الهدف على المدى القصير هو تلبية الطلب على Solein من مواقع الإنتاج الخاصة بالشركة. ولاحقًا، يمكن أيضًا التفكير في منح تراخيص التقنية لمصنّعين آخرين.",
+        "ووفقًا لساورا، يتعين على Solar Foods أن توفّق بين التقنية والتسويق والتمويل بحيث يمكن اتخاذ قرار الاستثمار في مصنع ثانٍ خلال العام المقبل. وتتكون خطة التمويل من جزأين: تمويل عبر الميزانية العمومية لـSolar Foods، ومساهمات من شركاء استراتيجيين يُفترض أن يتولّوا أجزاءً معيّنة من المنشأة. ومن إطار التمويل عبر الميزانية العمومية البالغ نحو 190 مليون يورو، جرى حتى الآن تأمين نحو 70 في المئة. وتعتزم Solar Foods جمع الجزء المتبقي من مؤسسات مالية خاصة ومقرضين ومستثمرين إضافيين في رأس المال. ولم يُتخذ بعد قرار بشأن التوزيع النهائي.",
+        "ومن الشروط الأساسية، ولا سيما بالنسبة إلى المقرضين، توافر تدفقات نقدية حرة كافية لسداد الديون. ويوضح ساورا: «السؤال إذن هو: ما حجم الدين الذي تسمح به الربحية والتدفقات النقدية الحرة؟». ووفقًا له، تغطي خطابات نوايا غير ملزمة من عملاء محتملين بالفعل كامل الطاقة الإنتاجية للمصنع التالي، لكن لا يزال يتعين تحويلها إلى التزامات شراء ملزمة.",
+    ],
+    cta="أهم أخبار مستقبل الغذاء كل أسبوع: ذا بريف.", cta_btn="اشترك مجانًا", cta_href="../../ar/#signup",
+    foot_brand="فيوتشر فود وورلد · ذا بريف", foot_links=[("../../impressum.html", "Impressum"), ("../../datenschutz.html", "سياسة الخصوصية")],
+)
+
 def e(s): return html.escape(s, quote=True)
 
 def page(d):
     up = "../../" if d["dir"].count("/") else "../"
     url = f"{BASE}/{d['dir']}/"
-    alts = [("en", f"{BASE}/solein-inside/"), ("ko", f"{BASE}/kr/solein-inside/")]
+    alts = [("en", f"{BASE}/solein-inside/"), ("ko", f"{BASE}/kr/solein-inside/"), ("ar", f"{BASE}/ar/solein-inside/")]
     if d["lang"] == "de": alts.insert(1, ("de", f"{BASE}/de/solein-inside/"))
     alt = "\n".join(f'  <link rel="alternate" hreflang="{l}" href="{h}">' for l, h in alts)
     robots = '  <meta name="robots" content="noindex">\n' if d["robots"] else ""
@@ -103,7 +129,7 @@ def page(d):
         paras.append(f"          <p>{e(p)}</p>")
     foot = " · ".join(f'<a href="{h}">{t}</a>' for h, t in d["foot_links"])
     return f"""<!DOCTYPE html>
-<html lang="{d['lang']}" dir="ltr">
+<html lang="{d['lang']}" dir="{d.get('textdir', 'ltr')}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -161,7 +187,7 @@ def page(d):
 </html>
 """
 
-for d in (DE, EN, KR):
+for d in (DE, EN, KR, AR):
     p = ROOT / d["dir"] / "index.html"
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(page(d), encoding="utf-8")

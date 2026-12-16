@@ -21,3 +21,7 @@ figcaption { margin-top: 8px; font-size: 0.75rem; color: #666; line-height: 1.45
 @media (max-width: 560px) { .portrait { float: none; width: 60%; margin: 0 0 16px; } }
 .body h2 { clear: both; font-family: headline, Impact, sans-serif; font-weight: 400; font-size: clamp(1.5rem, 3vw, 1.9rem); line-height: 1.2; margin: 1.6em 0 0.6em; letter-spacing: -0.005em; }
 html[lang="ko"] .body h2 { font-family: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-weight: 900; letter-spacing: -0.02em; }
+html[dir="rtl"] .portrait { float: left; margin: 4px 24px 12px 0; }
+html[lang="ar"] .body h2 { font-family: "Noto Kufi Arabic", "Geeza Pro", Tahoma, Arial, sans-serif; font-weight: 700; letter-spacing: normal; line-height: 1.4; }
+html[lang="ar"] .byline { letter-spacing: normal; }
+@media (max-width: 560px) { html[dir="rtl"] .portrait { float: none; margin: 0 0 16px; } }

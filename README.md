@@ -5,7 +5,7 @@ Vorschau: https://aloe24.github.io/futurefoodworld-website/
 
 ## Stand
 
-- Noch nicht live: `noindex` ist gesetzt, die Domain zeigt weiterhin auf die alte Seite bei ChatGPT.
+- Live: EN (`/`), KR (`/kr/`), AR (`/ar/`) seit 16.12.2026; DE (`/de/`) weiterhin versteckt (`noindex`).
 - Styleguide wie im Newsletter "The Brief": Anton (Überschriften), Roboto (Text), #222222, Magenta #cb0b82, Gelb #f5cb01, Linien #dddddd.
 - Platzhalter (gelb markiert): Impressum-Angaben, Datenschutzerklärung.
 - Anmeldeformular: angebunden über `js/signup.js`; solange `SIGNUP_ENDPOINT` leer ist, zeigt es nur den Hinweis "Anmeldung in Kürze".
