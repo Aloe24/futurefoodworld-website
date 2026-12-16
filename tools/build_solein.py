@@ -8,6 +8,7 @@ ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0
         "%3Ctext x='14' y='48' font-family='Arial' font-size='46' font-weight='bold' fill='%23f5cb01'%3EF%3C/text%3E%3C/svg%3E")
 
 DE = dict(
+    heads={1: 'Weltraumtechnik als Verkaufsargument', 2: 'Ballaststoffe als Vorteil gegenüber Whey', 4: 'Die zweite Fabrik als nächster Schritt'},
     lang="de", dir="de/solein-inside", robots=True, home="../../de/", nav_label="Sprache",
     nav=[("../../solein-inside/", "en", "EN"), ("../../kr/solein-inside/", "ko", "KR")],
     title="Solein Inside – FutureFoodWorld",
@@ -33,6 +34,7 @@ DE = dict(
 )
 
 EN = dict(
+    heads={1: 'Space technology as a selling point', 2: 'Fibre as an edge over whey', 4: 'A second factory as the next step'},
     lang="en", dir="solein-inside", robots=False, home="../", nav_label="Language",
     nav=[("../kr/solein-inside/", "ko", "KR")],
     title="Solein Inside – FutureFoodWorld",
@@ -58,6 +60,7 @@ EN = dict(
 )
 
 KR = dict(
+    heads={1: '판매 포인트가 된 우주 기술', 2: '유청과 차별화되는 식이섬유', 4: '다음 단계는 두 번째 공장'},
     lang="ko", dir="kr/solein-inside", robots=False, home="../../kr/", nav_label="언어",
     nav=[("../../solein-inside/", "en", "EN")],
     title="Solein Inside – 퓨처푸드월드",
@@ -94,7 +97,10 @@ def page(d):
     nav = "\n".join(f'        <a href="{h}" hreflang="{l}" lang="{l}">{t}</a>' for h, l, t in d["nav"])
     paras = [f'          <p>{e(d["paras"][0])}</p>']
     paras.insert(0, f'          <figure class="portrait"><img src="{up}img/ilkka-saura.jpg" width="600" height="776" alt="{e(d["portrait_alt"])}" loading="lazy"><figcaption>{e(d["portrait_cap"])}</figcaption></figure>')
-    paras += [f"          <p>{e(p)}</p>" for p in d["paras"][1:]]
+    for i, p in enumerate(d["paras"][1:], start=1):
+        if i in d["heads"]:
+            paras.append(f'          <h2>{e(d["heads"][i])}</h2>')
+        paras.append(f"          <p>{e(p)}</p>")
     foot = " · ".join(f'<a href="{h}">{t}</a>' for h, t in d["foot_links"])
     return f"""<!DOCTYPE html>
 <html lang="{d['lang']}" dir="ltr">
